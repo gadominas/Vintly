@@ -1,0 +1,11 @@
+{
+  "name": "Vintly",
+  "accent": "#2DD4BF",
+  "headline": ["Snap.", "Price.", "Sell."],
+  "sentence": "Phone photos in, Vinted listings out: written, priced and posted for you.",
+  "benefit": "Turn the pile you no longer need into money.",
+  "steps": "Photograph it. Check the price. Tap Post.",
+  "facts": "Free and open source, for iPhone and iPad, inside the free Scriptable app. One file, no server, no sign-up. Bring your own Claude or OpenAI key.",
+  "bannerAlt": "Vintly. Snap. Price. Sell. Phone photos in, Vinted listings out: written, priced and posted for you.",
+  "note": "Vintly's README header and banner are hand-made and kept as they are; this file gives the product site and the checks its words."
+}

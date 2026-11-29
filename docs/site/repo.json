@@ -24,6 +24,8 @@
     "sustainability"
   ],
   "install": {
+    "repo": "gadominas/Vintly",
+    "branch": "main",
     "kept": "Your items, photos and settings are kept.",
     "firstRun": "Sign in to Vinted when Vintly asks, then add a Claude or OpenAI key in Settings › AI settings for listings written from your photos."
   }

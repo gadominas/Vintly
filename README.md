@@ -19,37 +19,26 @@ Photograph it. Check the price. Tap **Post**.<br>Vintly sorts the photos into it
 
 </div>
 
-<p align="center">
-  <a href="docs/media/intro.mp4"><img src="docs/media/intro-card.webp" width="31%" alt="See it in action: a real session, sped up, from photos of kids' shoes to live Vinted listings"></a>
-  <img src="docs/screenshots/01-list.png" width="31%" alt="Items to post, each with a photo, title and price">
-  <img src="docs/screenshots/03-item.png" width="31%" alt="An item with cleaned photos, title and description">
-</p>
-<p align="center"><a href="docs/media/intro.mp4"><b>▶ Watch the full intro</b></a> (1 min 40 s, with sound)</p>
-
 > [!NOTE]
 > Screenshots are rendered from the app's real interface with invented sample data. The items and their photos are drawn, not photographed. The video is a real session.
 
 > [!IMPORTANT]
 > **Unofficial.** Not affiliated with, endorsed by or connected to Vinted. Vintly uses the same web requests as Vinted's own website, signed in as you, which Vinted's terms may not allow and which can change without notice. Use it with your own account and at your own risk. See [Disclaimer](#disclaimer).
 
-## Highlights
+## See it in action
 
-- **Photos to items.** Take or pick photos of several things at once; AI sorts them into items, and you can move a photo with two taps.
-- **Clean backgrounds.** An OpenAI image model outlines the item and Vintly cuts your own photo along it onto white, so the item stays exactly as photographed, including everything inside its outline (a screen, a print, dark parts). Or let the model redraw a studio photo (Vinted is told it's AI).
-- **Listings written for you.** Title, description, brand, condition and colours from the photos and your notes, in Lithuanian, English or another Vinted language, with a second language for buyers from abroad and a little humour if you like.
-- **Technical details, looked up.** ✦ AI finds the exact product on the web (or by its barcode or ISBN in free product databases) and adds its dimensions, weight, materials and specs at the end of the description.
-- **Every Vinted field filled.** Category, size, material and the other fields the category asks for, matched against Vinted's own lists, plus the parcel size.
-- **A fair price.** Starts from Vinted's own price suggestion for the item, or the AI's used price, and goes a set share below it, rounded.
-- **A pile at once.** Photograph several things; they're prepared two at a time while you wait or carry on, and posts go to Vinted one by one. Every card shows what's wrong with it (⚠) or that it's ready (✓).
-- **You post.** Adjust the price with − and + and tap **Post** right on the list (3 seconds to undo), or open the item, change any field and post from there; or save a Vinted draft to finish on the website.
-- **Your Vinted messages.** Every time Vintly opens it loads your conversations; the unread count leads the Messages tab and the widget. Read a conversation and reply without leaving Vintly.
-- **Your listings, with delete.** All your Vinted listings, also those posted from the website, with views, favourites, sold and reserved. Open one on Vinted, or delete it with two taps.
-- **Stickers and a QR code.** Fun stickers around the item (never over it) catch kids' eyes, and a small Vintly QR code on the main photo leads parents to this page. Preview them before you post, or turn them off.
-- **Share sheet.** Share photos from Photos straight into Vintly.
-- **Home Screen widget** with your unread Vinted messages and items waiting, a **launch screen**, **settings** with colours, layout and every limit, your own **AI key** with token usage, and **in-app updates**.
+<p align="center">
+  <a href="docs/media/intro.mp4"><img src="docs/media/intro-card.webp" width="31%" alt="Vintly in action: a real session, sped up, from photos of kids' shoes to live Vinted listings"></a>
+</p>
+<p align="center"><a href="docs/media/intro.mp4"><b>▶ Watch the full intro</b></a> (1 min 40 s, with sound)</p>
+<p align="center">Or take the tour, with a listing you can make yourself, on the <a href="https://gadominas.github.io/Vintly/"><b>Vintly site</b></a>.</p>
 
 ## Screenshots
 
+<p align="center">
+  <img src="docs/screenshots/01-list.png" width="31%" alt="Items to post, each with a photo, title and price">
+  <img src="docs/screenshots/03-item.png" width="31%" alt="An item with cleaned photos, title and description">
+</p>
 <p align="center">
   <img src="docs/screenshots/02-sort.png" width="31%" alt="New photos sorted into three items">
   <img src="docs/screenshots/04-fields.png" width="31%" alt="Vinted fields: category, brand, size, condition, colours and parcel">
@@ -77,6 +66,22 @@ Photograph it. Check the price. Tap **Post**.<br>Vintly sorts the photos into it
 <p align="center">
   <img src="docs/screenshots/14-widget.png" width="62%" alt="Home Screen widget with unread Vinted messages">
 </p>
+
+## Highlights
+
+- **Photos to items.** Take or pick photos of several things at once; AI sorts them into items, and you can move a photo with two taps.
+- **Clean backgrounds.** An OpenAI image model outlines the item and Vintly cuts your own photo along it onto white, so the item stays exactly as photographed, including everything inside its outline (a screen, a print, dark parts). Or let the model redraw a studio photo (Vinted is told it's AI).
+- **Listings written for you.** Title, description, brand, condition and colours from the photos and your notes, in Lithuanian, English or another Vinted language, with a second language for buyers from abroad and a little humour if you like.
+- **Technical details, looked up.** ✦ AI finds the exact product on the web (or by its barcode or ISBN in free product databases) and adds its dimensions, weight, materials and specs at the end of the description.
+- **Every Vinted field filled.** Category, size, material and the other fields the category asks for, matched against Vinted's own lists, plus the parcel size.
+- **A fair price.** Starts from Vinted's own price suggestion for the item, or the AI's used price, and goes a set share below it, rounded.
+- **A pile at once.** Photograph several things; they're prepared two at a time while you wait or carry on, and posts go to Vinted one by one. Every card shows what's wrong with it (⚠) or that it's ready (✓).
+- **You post.** Adjust the price with − and + and tap **Post** right on the list (3 seconds to undo), or open the item, change any field and post from there; or save a Vinted draft to finish on the website.
+- **Your Vinted messages.** Every time Vintly opens it loads your conversations; the unread count leads the Messages tab and the widget. Read a conversation and reply without leaving Vintly.
+- **Your listings, with delete.** All your Vinted listings, also those posted from the website, with views, favourites, sold and reserved. Open one on Vinted, or delete it with two taps.
+- **Stickers and a QR code.** Fun stickers around the item (never over it) catch kids' eyes, and a small Vintly QR code on the main photo leads parents to this page. Preview them before you post, or turn them off.
+- **Share sheet.** Share photos from Photos straight into Vintly.
+- **Home Screen widget** with your unread Vinted messages and items waiting, a **launch screen**, **settings** with colours, layout and every limit, your own **AI key** with token usage, and **in-app updates**.
 
 ## Install
 
