@@ -14,5 +14,10 @@
     "video": "1.10.1",
     "film": "1.10.2",
     "page": "1.10.2"
+  },
+  "checked": {
+    "version": "1.11.0",
+    "date": "2026-12-29",
+    "note": "1.10.2 (conversations fit the screen) and 1.11.0 Always upright: the screens are the same, and the video shows no conversation"
   }
 }
